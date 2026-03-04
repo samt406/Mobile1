@@ -1,0 +1,152 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TY Radio • Campus Streaming</title>
+  <meta name="description" content="TY Radio – campus live streaming, schedule, and shows. Mobile‑friendly for iPhone and Android." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="TY Radio Home">
+        <img src="assets/logo.svg" alt="TY Radio" width="140" height="36" />
+      </a>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#live">Live</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#shows">Shows</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>TY Radio</h1>
+          <p class="lead">Streaming knowledge, music, and campus life — now fully responsive on iPhone and Android.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#live">▶ Listen Live</a>
+            <a class="btn" href="#schedule">View Schedule</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="card player">
+            <h2 class="h4">Live Stream</h2>
+            <!-- TODO: Replace with your real stream URL (MP3/OGG). Example shown below. -->
+            <audio controls preload="metadata" style="width:100%">
+              <source src="assets/sample.mp3" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+            <p class="muted small">Tip: On iOS/Android, playback starts after user interaction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="live" class="section">
+      <div class="container">
+        <h2>Now Playing</h2>
+        <div class="grid cards">
+          <article class="card">
+            <h3 class="h5" id="np-title">Show Title</h3>
+            <p id="np-meta" class="muted">Host • 10:00–11:00</p>
+          </article>
+          <article class="card">
+            <h3 class="h5">Up Next</h3>
+            <p id="np-next" class="muted">Another Show • 11:00–12:00</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="section alt">
+      <div class="container">
+        <h2>Weekly Schedule</h2>
+        <div id="schedule-grid" class="table like-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="shows" class="section">
+      <div class="container">
+        <h2>Featured Shows</h2>
+        <div class="grid cards three">
+          <article class="card"><h3 class="h5">Campus Talk</h3><p>Student voices and stories.</p></article>
+          <article class="card"><h3 class="h5">STEM Hour</h3><p>Science & tech explained.</p></article>
+          <article class="card"><h3 class="h5">Music Mix</h3><p>Eclectic playlists and requests.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container two-col">
+        <div>
+          <h2>About TY Radio</h2>
+          <p>Modern, mobile‑first redesign replacing the legacy layout. Clean HTML5, CSS Grid/Flexbox, and accessible navigation without external dependencies.</p>
+          <ul class="muted">
+            <li>Responsive navigation and layout</li>
+            <li>Fast, system‑font stack</li>
+            <li>Accessible controls and landmarks</li>
+          </ul>
+        </div>
+        <div>
+          <picture>
+            <source srcset="assets/studio.webp" type="image/webp" />
+            <img src="assets/studio.jpg" alt="Radio studio" width="600" height="400" />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="grid form" action="#" method="post" onsubmit="return false;">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label class="full">
+            <span>Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <div class="full">
+            <button class="btn primary" type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> TY Radio</small>
+      <nav aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

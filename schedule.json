@@ -1,0 +1,36 @@
+[
+  {
+    "day": "Mon",
+    "slots": [
+      {
+        "time": "10:00",
+        "show": "News"
+      },
+      {
+        "time": "11:00",
+        "show": "Talk"
+      },
+      {
+        "time": "12:00",
+        "show": "Music"
+      }
+    ]
+  },
+  {
+    "day": "Tue",
+    "slots": [
+      {
+        "time": "10:00",
+        "show": "Lab"
+      },
+      {
+        "time": "11:00",
+        "show": "Talk"
+      },
+      {
+        "time": "12:00",
+        "show": "Music"
+      }
+    ]
+  }
+]
